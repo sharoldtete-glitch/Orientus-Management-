@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0A1F44">
+    <title>Contact & Diagnostic - Orientus Management</title>
+    <meta name="description" content="Contactez Orientus Management pour un diagnostic de vos systèmes de pilotage financier, l'automatisation de vos processus ou la structuration de vos levées de fonds.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <svg width="260" height="60" viewBox="0 0 260 60">
+                    <style>
+                        @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@700&display=swap');
+                        .orientus { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 26px; fill: #0066cc; }
+                        .management { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 26px; fill: #F2C94C; }
+                    </style>
+                    <text x="5" y="40" class="orientus">ORIENTUS</text>
+                    <text x="115" y="40" class="management">MANAGEMENT</text>
+                </svg>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="insights.html">Insights</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cta-button">
+            <a href="#contact-form" class="btn-primary">Confier une étude</a>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+   <!-- ─── BANNER ─── -->
+    <section class="page-banner">
+        <div class="container">
+            <h1 class="fade-in">Vous avez un projet. Parlons-en.</h1>
+            <p class="slide-up" style="animation-delay: 0.3s;">Étude de faisabilité, analyse statistique, cadre logique, formation GAR ou dossier de financement décrivez votre besoin en 2 lignes. Nous vous répondons personnellement sous 48h avec une proposition concrète.</p>
+        </div>
+    </section>
+
+
+    <section class="contact-info">
+        <div class="container">
+            <div class="contact-cards">
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Siège Opérationnel</h3>
+                    <p>Cotonou, Bénin<br><span style="font-size: 0.9em; color: #666;">Intervention sur toute la zone UEMOA</span></p>
+                </div>
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Téléphone & WhatsApp</h3>
+                    <p><a href="https://wa.me/22944974733" style="color: inherit; text-decoration: none;">+229 01 44 97 47 33</a></p>
+                </div>
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:contact@orientusmanagement.com" style="color: inherit; text-decoration: none;">contact@orientusmanagement.com</a></p>
+                </div>
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horaires d'ouverture</h3>
+                    <p>Lun - Ven : 08h30 - 18h00<br>Sam : Sur rendez-vous</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- ─── FORMULAIRE PRINCIPAL ─── -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-columns">
+                <div class="contact-form-column" data-aos="fade-right">
+                    <h2>Demander votre diagnostic gratuit</h2>
+
+                    <form id="contact-form" action="https://formspree.io/f/mqejlyva" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nom complet / Raison sociale</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email professionnel</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Téléphone (WhatsApp de préférence)</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Votre besoin principal</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Sélectionner un service</option>
+                                    <option value="faisabilite">Étude de faisabilité / Business Plan / EIES</option>
+                                    <option value="statistiques">Analyse statistique (SPSS, Stata, R) & collecte de données</option>
+                                    <option value="planification">Planification de projet / Cadre logique / MEAL</option>
+                                    <option value="formation">Formation professionnelle (GAR, KoboToolbox, SPSS...)</option>
+                                    <option value="financement">Dossier de financement BOAD / BNDE / Bailleurs</option>
+                                    <option value="autre">Autre demande</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Décrivez votre projet ou votre besoin (secteur, objectif, délai, bailleur ciblé...)</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Ex : Nous avons un projet agro-industriel à soumettre à la BOAD en octobre. Nous avons besoin d'une étude de faisabilité et d'une modélisation financière sur 5 ans..." required></textarea>
+                        </div>
+
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">J'accepte que mes données soient traitées de manière strictement confidentielle pour l'étude de mon dossier.</label>
+                        </div>
+
+                        <input type="text" name="_gotcha" style="display:none;">
+                        <input type="hidden" name="_subject" value="Nouveau diagnostic Orientus Management">
+
+                        <button type="submit" id="contact-btn" class="btn-primary">
+                            <span id="contact-btn-text">Envoyer ma demande</span>
+                            <span id="contact-btn-loading" style="display:none;">Envoi en cours...</span>
+                        </button>
+                    </form>
+
+                    <div id="contact-success" style="display:none; margin-top: 20px; padding: 16px 20px; background: rgba(45,106,79,0.1); border-left: 3px solid #2d6a4f; border-radius: 0 4px 4px 0; font-size: 14px; color: #2d6a4f;">
+                        ✓ <strong>Demande reçue.</strong> Nous analysons votre dossier et vous contactons personnellement sous 48h.
+                    </div>
+
+                    <div id="contact-error" style="display:none; margin-top: 20px; padding: 16px 20px; background: rgba(255,80,80,0.08); border-left: 3px solid #ff5050; border-radius: 0 4px 4px 0; font-size: 14px; color: #cc0000;">
+                        ⚠ Une erreur s'est produite. Écrivez-nous directement sur WhatsApp :
+                        <a href="https://wa.me/22944974733" style="color: #0A1F44; font-weight: 500;">+229 44 97 47 33</a>
+                    </div>
+                </div>
+
+                <div class="map-column" data-aos="fade-left">
+                    <h2>Notre ancrage</h2>
+                    <div class="map-container">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Cotonou,Benin&t=&z=13&ie=UTF-8&iwloc=&output=embed"
+                            width="100%"
+                            height="450"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ─── BOOKING ─── -->
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <h2>Planifier une session de travail</h2>
+            <p>Prenez rendez-vous pour discuter de votre étude de faisabilité, de votre collecte de données ou de la conception de votre cadre logique — en visio ou en présentiel à Cotonou.</p>
+            <div class="booking-container">
+                <div class="booking-options">
+                    <div class="booking-option" data-aos="fade-up">
+                        <div class="option-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3>Consultation Visio</h3>
+                        <p>Échange via Teams ou Google Meet. Idéal pour nos clients ONG, agences et PME dans toute la sous-région UEMOA. Partage d'écran inclus pour examiner vos documents existants.</p>
+                        <a href="#booking-form" class="btn-secondary">Réserver un créneau Visio</a>
+                    </div>
+                    <div class="booking-option" data-aos="fade-up" data-aos-delay="100">
+                        <div class="option-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Rendez-vous au cabinet</h3>
+                        <p>Une session de travail à Cotonou pour cadrer votre étude, structurer votre dispositif de collecte de données ou définir l'architecture de votre dossier de financement.</p>
+                        <a href="#booking-form" class="btn-secondary">Réserver un créneau Présentiel</a>
+                    </div>
+                </div>
+
+                <div id="booking-form" class="booking-form" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Réservation de créneau</h3>
+
+                    <form id="booking-submit" action="https://formspree.io/f/mqejlyva" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="booking-name">Nom complet</label>
+                                <input type="text" id="booking-name" name="booking-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="booking-email">Email professionnel</label>
+                                <input type="email" id="booking-email" name="booking-email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="booking-phone">Téléphone</label>
+                                <input type="tel" id="booking-phone" name="booking-phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="booking-type">Format de la rencontre</label>
+                                <select id="booking-type" name="booking-type" required>
+                                    <option value="">Sélectionner</option>
+                                    <option value="virtual">Visioconférence (Teams / Google Meet)</option>
+                                    <option value="in-person">Présentiel (Cotonou, Bénin)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="booking-date">Date souhaitée</label>
+                                <input type="date" id="booking-date" name="booking-date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="booking-time">Heure souhaitée (GMT+1)</label>
+                                <select id="booking-time" name="booking-time" required>
+                                    <option value="">Sélectionner</option>
+                                    <option value="09:00">09:00</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="16:00">16:00</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <input type="text" name="_gotcha" style="display:none;">
+                        <input type="hidden" name="_subject" value="Nouvelle réservation de rendez-vous — Orientus Management">
+
+                        <button type="submit" id="booking-btn" class="btn-primary">
+                            <span id="booking-btn-text">Confirmer la demande</span>
+                            <span id="booking-btn-loading" style="display:none;">Traitement...</span>
+                        </button>
+                    </form>
+
+                    <div id="booking-success" style="display:none; margin-top: 20px; padding: 16px 20px; background: rgba(45,106,79,0.1); border-left: 3px solid #2d6a4f; border-radius: 0 4px 4px 0; font-size: 14px; color: #2d6a4f;">
+                        ✓ <strong>Demande enregistrée !</strong> Nous vous confirmons ce créneau (ou vous proposons une alternative) par email sous 24h.
+                    </div>
+                    <div id="booking-error" style="display:none; margin-top: 20px; padding: 16px 20px; background: rgba(255,80,80,0.08); border-left: 3px solid #ff5050; border-radius: 0 4px 4px 0; font-size: 14px; color: #cc0000;">
+                        ⚠ Une erreur s'est produite. Réessayez ou écrivez-nous sur WhatsApp.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ─── FAQ ─── -->
+    <section class="faq-section" style="padding: 80px 0; background: #fff;">
+        <div class="container" style="max-width: 800px; margin: 0 auto;">
+            <h2 style="text-align: center; color: #0A1F44; margin-bottom: 40px; font-size: 2.2rem;">Questions Fréquentes</h2>
+
+            <div class="faq-container">
+
+                <div class="faq-item" style="border-bottom: 1px solid #eee; padding: 20px 0;">
+                    <div class="faq-question" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="toggleFaq(this)">
+                        <h3 style="margin: 0; font-size: 1.1rem; color: #333;">Quels types d'organisations accompagnez-vous ?</h3>
+                        <i class="fas fa-plus" style="color: #C9A84C;"></i>
+                    </div>
+                    <div class="faq-answer" style="display: none; padding-top: 15px; color: #666; line-height: 1.6;">
+                        <p>Nous accompagnons les <strong>PME et entreprises privées</strong> (agro-industrie, BTP, santé, commerce), les <strong>ONG et associations</strong> qui répondent aux appels à projets AFD, UE, PNUD ou FIDA, les <strong>institutions publiques</strong> qui ont des projets de développement à structurer, et les <strong>porteurs de projets</strong> qui cherchent un financement BOAD ou BNDE. Toute intervention dans la zone UEMOA est couverte.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" style="border-bottom: 1px solid #eee; padding: 20px 0;">
+                    <div class="faq-question" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="toggleFaq(this)">
+                        <h3 style="margin: 0; font-size: 1.1rem; color: #333;">Comment se déroule une mission d'étude de faisabilité ?</h3>
+                        <i class="fas fa-plus" style="color: #C9A84C;"></i>
+                    </div>
+                    <div class="faq-answer" style="display: none; padding-top: 15px; color: #666; line-height: 1.6;">
+                        <p>La mission se déroule en quatre phases. D'abord le <strong>cadrage</strong> nous définissons ensemble le périmètre, les objectifs et les livrables attendus. Ensuite la <strong>collecte</strong> analyse documentaire, enquêtes terrain et entretiens avec les parties prenantes. Puis <strong>l'analyse</strong> modélisation financière, étude de marché, évaluation des risques et de l'impact environnemental et social (EIES) si nécessaire. Enfin la <strong>restitution</strong> livraison du rapport complet et présentation au commanditaire. Le délai moyen est de 3 à 5 semaines selon la complexité.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" style="border-bottom: 1px solid #eee; padding: 20px 0;">
+                    <div class="faq-question" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="toggleFaq(this)">
+                        <h3 style="margin: 0; font-size: 1.1rem; color: #333;">Quels logiciels utilisez-vous pour l'analyse statistique ?</h3>
+                        <i class="fas fa-plus" style="color: #C9A84C;"></i>
+                    </div>
+                    <div class="faq-answer" style="display: none; padding-top: 15px; color: #666; line-height: 1.6;">
+                        <p>Pour la <strong>collecte terrain</strong>, nous utilisons KoboToolbox et ODK standards internationaux pour les enquêtes en zones à connectivité limitée. Pour le <strong>traitement statistique</strong>, nous maîtrisons SPSS, Stata et R selon la nature des analyses requises (statistiques descriptives, tests d'hypothèses, régressions, analyses économétriques). Pour la <strong>visualisation</strong>, nous produisons des tableaux de bord sur Google Looker Studio ou Power BI, lisibles par vos équipes et vos bailleurs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" style="border-bottom: 1px solid #eee; padding: 20px 0;">
+                    <div class="faq-question" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="toggleFaq(this)">
+                        <h3 style="margin: 0; font-size: 1.1rem; color: #333;">Vos formations sont-elles reconnues par les bailleurs internationaux ?</h3>
+                        <i class="fas fa-plus" style="color: #C9A84C;"></i>
+                    </div>
+                    <div class="faq-answer" style="display: none; padding-top: 15px; color: #666; line-height: 1.6;">
+                        <p>Nos formations sont conçues et animées par des praticiens <strong>certifiés AFD</strong> sur les cadres logiques et la gestion de projets de développement. Les contenus sont alignés sur les exigences méthodologiques de l'AFD, de l'Union Européenne, du PNUD et de la Banque Mondiale. Chaque participant reçoit une <strong>attestation de formation professionnelle</strong> à l'issue de la session.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" style="border-bottom: 1px solid #eee; padding: 20px 0;">
+                    <div class="faq-question" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="toggleFaq(this)">
+                        <h3 style="margin: 0; font-size: 1.1rem; color: #333;">Quelles sont vos conditions de paiement ?</h3>
+                        <i class="fas fa-plus" style="color: #C9A84C;"></i>
+                    </div>
+                    <div class="faq-answer" style="display: none; padding-top: 15px; color: #666; line-height: 1.6;">
+                        <p>Nos missions sont facturées avec un <strong>acompte de 50% à la signature</strong> du contrat ou de la lettre de commande, et le solde de 50% à la livraison du livrable final. Pour les formations, le règlement complet est exigé avant le démarrage de la session. Nous acceptons les virements bancaires, Mobile Money (MTN MoMo, Moov) et les paiements institutionnels par bon de commande.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+<script>
+function toggleFaq(element) {
+    const answer = element.nextElementSibling;
+    const icon = element.querySelector('i');
+    
+    if (answer.style.display === "block") {
+        answer.style.display = "none";
+        icon.classList.replace('fa-minus', 'fa-plus');
+    } else {
+        answer.style.display = "block";
+        icon.classList.replace('fa-plus', 'fa-minus');
+    }
+}
+
+// Gestionnaires des deux formulaires (Contact + Booking)
+document.addEventListener('DOMContentLoaded', function() {
+    function handleForm(formId, btnId, textId, loadingId, successId, errorId) {
+        var form = document.getElementById(formId);
+        if (!form) return;
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            var btn = document.getElementById(btnId);
+            var btnText = document.getElementById(textId);
+            var btnLoading = document.getElementById(loadingId);
+            var successMsg = document.getElementById(successId);
+            var errorMsg = document.getElementById(errorId);
+
+            btnText.style.display = 'none';
+            btnLoading.style.display = 'inline';
+            btn.disabled = true;
+            successMsg.style.display = 'none';
+            errorMsg.style.display = 'none';
+
+            fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form),
+                headers: { 'Accept': 'application/json' }
+            })
+            .then(function(response) {
+                if (response.ok) {
+                    form.style.display = 'none';
+                    successMsg.style.display = 'block';
+                } else {
+                    throw new Error('Erreur');
+                }
+            })
+            .catch(function() {
+                errorMsg.style.display = 'block';
+                btnText.style.display = 'inline';
+                btnLoading.style.display = 'none';
+                btn.disabled = false;
+            });
+        });
+    }
+
+    handleForm('contact-form', 'contact-btn', 'contact-btn-text', 'contact-btn-loading', 'contact-success', 'contact-error');
+    handleForm('booking-submit', 'booking-btn', 'booking-btn-text', 'booking-btn-loading', 'booking-success', 'booking-error');
+});
+</script>
+
+      <!-- ─── FOOTER ─── -->
+    <footer>
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h3>Orientus Management</h3>
+                    <p>Bureau d'études expert en planification de projets, ingénierie statistique et suivi-évaluation (GAR) pour les institutions, ONG et PME en Afrique de l'Ouest francophone.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="insights.html">Insights</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact direct</h3>
+                    <p>Cotonou, Bénin<br>Zone UEMOA</p>
+                    <p>Email: <a href="mailto:contact@orientusmanagement.com">contact@orientusmanagement.com</a><br>
+                    <a style="color: white; text-decoration:none" href="https://wa.me/22944974733">Tél : +229 44 97 47 33</a></p>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/company/orientus-management" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://wa.me/22944974733" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Orientus Management. Tous droits réservés. Planifier. Analyser. Évaluer.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

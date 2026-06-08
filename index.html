@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orientus Management | Bureau d'études, Planification & Suivi-Évaluation</title>
+    <meta name="theme-color" content="#0A1F44">
+    <meta name="description" content="Bureau d'études en Afrique de l'Ouest. Expertise en planification de projets, études de faisabilité (EIES), analyse statistique (SPSS, Stata) et suivi-évaluation (GAR).">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <style>
+        .hero-benefits {
+            list-style: none;
+            padding: 0;
+            margin: 25px 0 35px 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        .hero-benefits li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            text-align: left;
+        }
+        .hero-benefits i {
+            color: #C9A84C;
+            margin-top: 5px;
+            font-size: 1.2rem;
+        }
+        .intro-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            max-width: 900px;
+            margin: 0 auto 50px auto;
+            text-align: left;
+        }
+        .intro-point {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(10, 31, 68, 0.04);
+        }
+        .intro-point i {
+            color: #0A1F44;
+            font-size: 1.5rem;
+            background: rgba(201, 168, 76, 0.1);
+            padding: 12px;
+            border-radius: 50%;
+        }
+        .testimonials {
+            background-color: #f5f7fa;
+            padding: 80px 0;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .testimonials .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .testimonials h2 {
+            color: #0A1F44;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+        }
+        .testimonials h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: #C9A84C;
+        }
+        .testimonial-slider-wrapper {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 50px;
+        }
+        .testimonial-slider {
+            overflow: hidden;
+            border-radius: 10px;
+            background: #ffffff;
+            box-shadow: 0 10px 30px rgba(10, 31, 68, 0.08);
+        }
+        .testimonial-track {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .testimonial-slide {
+            min-width: 100%;
+            box-sizing: border-box;
+            padding: 40px;
+        }
+        .testimonial-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .quote-icon {
+            font-size: 2rem;
+            color: #C9A84C;
+            margin-bottom: 20px;
+        }
+        .testimonial-content p {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-align: left;
+        }
+        .author-name {
+            font-weight: 700;
+            color: #0A1F44;
+            font-size: 1.1rem;
+        }
+        .author-position {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #0A1F44;
+            color: #ffffff;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s ease;
+            z-index: 10;
+        }
+        .carousel-btn:hover {
+            background-color: #C9A84C;
+            color: #0A1F44;
+        }
+        .prev-btn { left: 0; }
+        .next-btn { right: 0; }
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            background-color: #ccc;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .dot.active {
+            background-color: #0A1F44;
+            transform: scale(1.2);
+        }
+        @media (max-width: 768px) {
+            .testimonial-slider-wrapper { padding: 0; }
+            .carousel-btn { display: none; }
+            .testimonial-slide { padding: 30px 20px; }
+            .intro-point { flex-direction: column; text-align: center; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <svg width="260" height="60" viewBox="0 0 260 60">
+                    <style>
+                        @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@700&display=swap');
+                        .orientus { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 26px; fill: #0066cc }
+                        .management { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 26px; fill: #F2C94C; }
+                    </style>
+                    <text x="5" y="40" class="orientus">ORIENTUS</text>
+                    <text x="115" y="40" class="management">MANAGEMENT</text>
+                </svg>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="insights.html">Insights</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cta-button">
+            <a href="contact.html" class="btn-primary">Confier une étude</a>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tagline" style="color: #C9A84C; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; display: block; margin-bottom: 15px;">
+                Planifier. Analyser. Évaluer.
+            </span>
+            
+            <h1>L'Ingénierie de Projet et l'Analyse Statistique au service de votre Impact.</h1>
+            
+            <!-- CORRECTION ICI : La balise <p> a été fermée proprement et le texte adapté -->
+            <p style="margin: 20px 0 30px 0; color: #ffffff; font-size: 1.1rem; line-height: 1.6;">
+                Nous aidons les PME et organisations  <strong>avec une forte expertise dans l'agro-industrie et la sécurité alimentaire</strong>  à structurer leur performance opérationnelle, automatiser leurs processus et monter des dossiers de financement solides.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="contact.html" class="btn-primary">Solliciter notre cabinet</a>
+                <a href="services.html" class="btn-secondary">Découvrir nos expertises</a>
+            </div>
+        </div>
+        <div class="hero-image"></div>
+    </section>
+
+    <section class="intro">
+        <div class="container">
+            <h2>L'exigence institutionnelle pour vos projets de développement</h2>
+            
+            <div class="intro-grid">
+                <div class="intro-point">
+                    <i class="fas fa-database"></i>
+                    <div>
+                        <h4 style="color: #0A1F44; margin-top: 0; margin-bottom: 5px; font-size: 1.2rem;">Rigueur et intégrité des données terrain</h4>
+                        <p style="margin: 0; color: #666; line-height: 1.6;">La réussite d'un projet repose sur la qualité de ses données de base. Nous concevons des dispositifs de collecte robustes (KoboToolbox, ODK) et traitons vos données avec des logiciels de pointe pour garantir des analyses incontestables.</p>
+                    </div>
+                </div>
+                <div class="intro-point">
+                    <i class="fas fa-project-diagram"></i>
+                    <div>
+                        <h4 style="color: #0A1F44; margin-top: 0; margin-bottom: 5px; font-size: 1.2rem;">Conformité aux standards des bailleurs</h4>
+                        <p style="margin: 0; color: #666; line-height: 1.6;">Les institutions internationales (Banque Mondiale, AFD, UE) exigent des cadres logiques stricts et des études d'impact (EIES). Nous structurons l'architecture de vos projets pour répondre millimètre par millimètre à ces critères de financement.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="100">0</div>
+                    <div class="stat-label">% de nos études alignées sur les normes internationales (GAR, MEAL)</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="3">0</div>
+                    <div class="stat-label">Logiciels experts maîtrisés par nos statisticiens (SPSS, Stata, R)</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="8">0</div>
+                    <div class="stat-label">Pays couverts dans la zone UEMOA pour nos déploiements et formations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2>Nos expertises métiers</h2>
+            <div class="service-cards">
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-signature"></i>
+                    </div>
+                    <h3>Études de Faisabilité & Évaluations</h3>
+                    <p>Rédaction de plans d'affaires bancables, modélisations financières complexes, analyses de marché et Études d'Impact Environnemental et Social (EIES) pour sécuriser vos investissements.</p>
+                    <a href="services.html#faisabilite" class="service-link">En savoir plus</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Analyse Statistique & Data</h3>
+                    <p>Digitalisation des collectes de données terrain (KoboToolbox, ODK) et traitement quantitatif approfondi de vos bases de données via des logiciels économétriques (SPSS, Stata, R).</p>
+                    <a href="services.html#statistiques" class="service-link">En savoir plus</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Planification & Gestion (M&E)</h3>
+                    <p>Conception de cadres logiques, élaboration de Théories du Changement, budgétisation et mise en place de dispositifs complets de Suivi et Évaluation (MEAL) pour vos programmes.</p>
+                    <a href="services.html#planification" class="service-link">En savoir plus</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Formations Professionnelles</h3>
+                    <p>Modules de formation certifiants en Gestion Axée sur les Résultats (GAR) et maîtrise des logiciels statistiques pour monter en compétence les cadres d'entreprises, d'ONG et d'institutions.</p>
+                    <a href="formations.html" class="service-link">En savoir plus</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>L'impact mesuré par nos partenaires</h2>
+            <div class="testimonial-slider-wrapper">
+                <div class="testimonial-slider">
+                    <div class="testimonial-track">
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <p>"Le déploiement de KoboToolbox par l'équipe d'Orientus a révolutionné notre collecte de données sur le terrain. L'analyse statistique sous SPSS nous a permis de justifier l'impact de nos actions auprès de nos bailleurs institutionnels avec une rigueur absolue."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <svg width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="30" fill="#f5f5f5"/><circle cx="30" cy="20" r="12" fill="#0A1F44"/><path d="M30,60 C45,60 50,40 50,40 L10,40 C10,40 15,60 30,60 Z" fill="#0A1F44"/></svg>
+                                    </div>
+                                    <div class="author-info">
+                                        <div class="author-name">Coordinateur de Programme</div>
+                                        <div class="author-position">ONG Internationale de Développement</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <p>"Nous avions besoin d'une Étude d'Impact Environnemental et Social (EIES) couplée à une modélisation financière complexe pour notre nouveau site agro-industriel. Orientus Management a livré un document qui a passé haut la main l'audit de la BOAD."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <svg width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="30" fill="#f5f5f5"/><circle cx="30" cy="20" r="12" fill="#0A1F44"/><path d="M30,60 C45,60 50,40 50,40 L10,40 C10,40 15,60 30,60 Z" fill="#0A1F44"/></svg>
+                                    </div>
+                                    <div class="author-info">
+                                        <div class="author-name">Directeur des Opérations</div>
+                                        <div class="author-position">Consortium Agro-industriel, Bénin</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <p>"Les cadres de notre agence manquaient de méthodologie sur la Gestion Axée sur les Résultats (GAR). La Masterclass organisée par Orientus a été d'un niveau technique exceptionnel, rendant nos équipes immédiatement autonomes sur leurs cadres logiques."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <svg width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="30" fill="#f5f5f5"/><circle cx="30" cy="20" r="12" fill="#0A1F44"/><path d="M30,60 C45,60 50,40 50,40 L10,40 C10,40 15,60 30,60 Z" fill="#0A1F44"/></svg>
+                                    </div>
+                                    <div class="author-info">
+                                        <div class="author-name">Directeur Planification</div>
+                                        <div class="author-position">Agence Gouvernementale, Togo</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+
+                <div class="carousel-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const track = document.querySelector('.testimonial-track');
+                const slides = Array.from(track.children);
+                const nextButton = document.querySelector('.next-btn');
+                const prevButton = document.querySelector('.prev-btn');
+                const dots = document.querySelectorAll('.dot');
+                let currentIndex = 0;
+                const slideCount = slides.length;
+                let autoPlayInterval;
+                const updateCarousel = (index) => {
+                    track.style.transform = `translateX(-${index * 100}%)`;
+                    dots.forEach(dot => dot.classList.remove('active'));
+                    dots[index].classList.add('active');
+                    currentIndex = index;
+                };
+                const moveToNextSlide = () => {
+                    let nextIndex = currentIndex + 1;
+                    if (nextIndex >= slideCount) nextIndex = 0;
+                    updateCarousel(nextIndex);
+                };
+                const moveToPrevSlide = () => {
+                    let prevIndex = currentIndex - 1;
+                    if (prevIndex < 0) prevIndex = slideCount - 1;
+                    updateCarousel(prevIndex);
+                };
+                nextButton.addEventListener('click', () => { moveToNextSlide(); resetAutoPlay(); });
+                prevButton.addEventListener('click', () => { moveToPrevSlide(); resetAutoPlay(); });
+                dots.forEach((dot, index) => {
+                    dot.addEventListener('click', () => { updateCarousel(index); resetAutoPlay(); });
+                });
+                const startAutoPlay = () => { autoPlayInterval = setInterval(moveToNextSlide, 5000); };
+                const resetAutoPlay = () => { clearInterval(autoPlayInterval); startAutoPlay(); };
+                startAutoPlay();
+            });
+        </script>
+    </section>
+
+    <section class="contact-form">
+        <div class="container">
+            <h2>Confiez-nous l'étude ou l'évaluation de votre projet</h2>
+            <p style="text-align:center; color:#666; margin-bottom:40px;">Bénéficiez de l'expertise de notre bureau d'études pour une proposition technique et financière adaptée à vos Termes de Référence (TDR).</p>
+
+            <form id="quick-contact" action="https://formspree.io/f/mqejlyva" method="POST">
+
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Votre nom et votre fonction (ex : Marc KODO, Directeur Pays)" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Votre adresse email professionnelle" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="Décrivez succinctement votre besoin : EIES, élaboration d'un cadre logique, collecte de données (ODK/SPSS), ou projet de formation GAR..." required></textarea>
+                </div>
+
+                <input type="text" name="_gotcha" style="display:none;">
+                <input type="hidden" name="_subject" value="Nouvelle demande Bureau d'études - Orientus Management">
+
+                <button type="submit" id="quick-btn" class="btn-primary">
+                    <span id="quick-btn-text">Demander une proposition technique (Sous 48h)</span>
+                    <span id="quick-btn-loading" style="display:none;">Envoi de la demande en cours...</span>
+                </button>
+
+            </form>
+
+            <div id="quick-success" style="display:none; margin-top: 20px; padding: 16px 20px; background: rgba(45,106,79,0.1); border-left: 3px solid #2d6a4f; border-radius: 0 4px 4px 0; font-size: 14px; color: #2d6a4f;">
+                ✓ <strong>Demande enregistrée !</strong> Un consultant senior étudie vos besoins et vous contacte sous 48 heures.
+            </div>
+
+            <div id="quick-error" style="display:none; margin-top: 20px; padding: 16px 20px; background: rgba(255,80,80,0.08); border-left: 3px solid #ff5050; border-radius: 0 4px 4px 0; font-size: 14px; color: #cc0000;">
+                ⚠ Une erreur technique s'est produite. Vous pouvez nous soumettre votre demande directement par WhatsApp :
+                <a href="https://wa.me/22944974733" style="color: #0A1F44; font-weight: 500;">+229 44 97 47 33</a>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var form = document.getElementById('quick-contact');
+        if (!form) return;
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            var btn = document.getElementById('quick-btn');
+            var btnText = document.getElementById('quick-btn-text');
+            var btnLoading = document.getElementById('quick-btn-loading');
+            var successMsg = document.getElementById('quick-success');
+            var errorMsg = document.getElementById('quick-error');
+            btnText.style.display = 'none';
+            btnLoading.style.display = 'inline';
+            btn.disabled = true;
+            successMsg.style.display = 'none';
+            errorMsg.style.display = 'none';
+            fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form),
+                headers: { 'Accept': 'application/json' }
+            })
+            .then(function(response) {
+                if (response.ok) {
+                    form.style.display = 'none';
+                    successMsg.style.display = 'block';
+                } else { throw new Error('Erreur'); }
+            })
+            .catch(function() {
+                errorMsg.style.display = 'block';
+                btnText.style.display = 'inline';
+                btnLoading.style.display = 'none';
+                btn.disabled = false;
+            });
+        });
+    });
+    </script>
+
+   <footer>
+       <div class="container">
+           <div class="footer-columns">
+               <div class="footer-column">
+                   <h3>Orientus Management</h3>
+                   <p>Bureau d'études expert en planification de projets, ingénierie statistique et suivi-évaluation (GAR) pour les institutions et ONG en Afrique de l'Ouest.</p>
+               </div>
+               <div class="footer-column">
+                   <h3>Liens rapides</h3>
+                   <ul>
+                       <li><a href="index.html">Accueil</a></li>
+                       <li><a href="services.html">Services</a></li>
+                       <li><a href="formations.html">Formations</a></li>
+                       <li><a href="about.html">À propos</a></li>
+                       <li><a href="insights.html">Insights</a></li>
+                       <li><a href="contact.html">Contact</a></li>
+                   </ul>
+               </div>
+               <div class="footer-column">
+                   <h3>Contact direct</h3>
+                   <p>Cotonou, Bénin<br>Zone UEMOA</p>
+                   <p>Email: <a href="mailto:contact@orientusmanagement.com">contact@orientusmanagement.com</a><br>
+                   <a style="color: white; text-decoration:none" href="https://wa.me/22944974733">Tél : +229 01 44 97 47 33</a></p>
+                   <div class="social-links">
+                       <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                       <a href="#" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                       <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                       <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                       <a href="https://www.linkedin.com/company/orientus-management" target="_blank"><i class="fab fa-linkedin"></i></a>
+                       <a href="https://wa.me/22944974733" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                   </div>
+               </div>
+           </div>
+           <div class="footer-bottom">
+               <p>&copy; 2026 Orientus Management. Tous droits réservés. Planifier. Analyser. Évaluer.</p>
+           </div>
+       </div>
+   </footer>
+
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+   <script src="script.js"></script>
+</body>
+</html>
